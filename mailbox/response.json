@@ -1,78 +1,9 @@
 {
-  "id": "b011ad4c-977c-401b-bf94-d77b027f18e8",
-  "op": "get_due",
-  "executed_at": "2026-12-25T01:03:44+09:00",
-  "deck": "乙4",
-  "deck_id": 1793788908966,
-  "cards": [
-    {
-      "note_id": 1793788923414,
-      "ord": 0,
-      "button_count": 4,
-      "next_review_times": [
-        "⁨10⁩m",
-        "⁨15⁩m",
-        "⁨1⁩d",
-        "⁨2⁩d"
-      ],
-      "media_files": [],
-      "card_id": 1793788923415,
-      "deck_id": 1793788908966,
-      "card_name": "カード 1",
-      "front": "ガソリンの燃焼範囲（爆発範囲）の代表値は？",
-      "back": "約1.4〜7.6 vol%",
-      "fields": [
-        "ガソリンの燃焼範囲（爆発範囲）の代表値は？",
-        "約1.4〜7.6 vol%"
-      ],
-      "tags": [],
-      "model_id": 1793716978433
-    },
-    {
-      "note_id": 1793788923408,
-      "ord": 0,
-      "button_count": 4,
-      "next_review_times": [
-        "⁨10⁩m",
-        "⁨13⁩d",
-        "⁨1.4⁩mo",
-        "⁨2.6⁩mo"
-      ],
-      "media_files": [],
-      "card_id": 1793788923409,
-      "deck_id": 1793788908966,
-      "card_name": "カード 1",
-      "front": "セルフスタンドのハイオクガソリン用ノズルの指定色は？",
-      "back": "黄",
-      "fields": [
-        "セルフスタンドのハイオクガソリン用ノズルの指定色は？",
-        "黄"
-      ],
-      "tags": [],
-      "model_id": 1793716978433
-    },
-    {
-      "note_id": 1793788923382,
-      "ord": 0,
-      "button_count": 4,
-      "next_review_times": [
-        "⁨10⁩m",
-        "⁨7⁩d",
-        "⁨24⁩d",
-        "⁨1.6⁩mo"
-      ],
-      "media_files": [],
-      "card_id": 1793788923383,
-      "deck_id": 1793788908966,
-      "card_name": "カード 1",
-      "front": "• 変更工事中に、工事に関係のない部分を継続して仮に使用（仮使用）する場合、誰からどのような手続き（処分）を受ける必要がありますか？",
-      "back": "市町村長等の「仮使用の承認（Approval）」≠ 認可（Authorize, from Fire Prvevention Rules: 予防規定）",
-      "fields": [
-        "• 変更工事中に、工事に関係のない部分を継続して仮に使用（仮使用）する場合、誰からどのような手続き（処分）を受ける必要がありますか？",
-        "市町村長等の「仮使用の承認（Approval）」≠ 認可（Authorize, from Fire Prvevention Rules: 予防規定）"
-      ],
-      "tags": [],
-      "model_id": 1793716978433
-    }
-  ]
+  "id": "a7998adb-de42-4010-a0cf-c46c2e522713",
+  "op": "grade_card",
+  "executed_at": "2026-12-25T01:06:19+09:00",
+  "ease": 3,
+  "note_id": 1793788923414,
+  "ord": 0,
+  "status": "graded"
 }
